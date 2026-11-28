@@ -103,6 +103,7 @@
     {"link":"io.gamemaker.gm_filter_rgbnoise-1.0.0","name":"io.gamemaker.gm_filter_rgbnoise-1.0.0","path":"io.gamemaker.gm_filter_rgbnoise-1.0.0.yyp",},
     {"link":"io.gamemaker.gm_filter_colourise-1.0.0","name":"io.gamemaker.gm_filter_colourise-1.0.0","path":"io.gamemaker.gm_filter_colourise-1.0.0.yyp",},
     {"link":"io.gamemaker.gm_filter_ripples-1.0.0","name":"io.gamemaker.gm_filter_ripples-1.0.0","path":"io.gamemaker.gm_filter_ripples-1.0.0.yyp",},
+    {"link":"io.gamemaker.gm_filter_distort-1.0.0","name":"io.gamemaker.gm_filter_distort-1.0.0","path":"io.gamemaker.gm_filter_distort-1.0.0.yyp",},
   ],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"GMEXT-Steamworks.html","CopyToMask":-1,"filePath":"datafiles","name":"GMEXT-Steamworks.html","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
@@ -110,7 +111,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.0.27",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Asteroid Mining Corporation",
   "resources":[
@@ -572,6 +573,7 @@
     {"id":{"name":"spr_weapon_effect_arrow1","path":"sprites/spr_weapon_effect_arrow1/spr_weapon_effect_arrow1.yy",},},
     {"id":{"name":"spr_wood_crate","path":"sprites/spr_wood_crate/spr_wood_crate.yy",},},
     {"id":{"name":"spr_xp_orb","path":"sprites/spr_xp_orb/spr_xp_orb.yy",},},
+    {"id":{"name":"Sprite106","path":"sprites/Sprite106/Sprite106.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",

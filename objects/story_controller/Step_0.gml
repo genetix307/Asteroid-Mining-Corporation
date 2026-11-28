@@ -38,7 +38,7 @@ if store.story_scene=2 {
     if show_fade>1 { store.story_scene=4 save_game() room=rm_demo_cta }
 
     if story_frame=0 { text_frame="Look at you, you've come a long ways since your first day here at the company haven't you." }
-    if story_frame=1 { text_frame="I've seen your hard work and diligence, and I think it is about time we do something to truly recognize the effort you've put in to help grow my business." }
+    if story_frame=1 { text_frame="I've seen your hard work and I think it is about time we do something to recognize the effort you've put in to help grow my business." }
     if story_frame=2 { text_frame="A pizza party!! Go ahead, take an extra hour for lunch and we'll have some fresh pizzas delivered up to your ship. You earned it!" }
     exit
 }

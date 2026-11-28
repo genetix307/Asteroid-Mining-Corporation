@@ -479,5 +479,6 @@
     {"name":"spr_weapon_effect_arrow1","order":20,"path":"sprites/spr_weapon_effect_arrow1/spr_weapon_effect_arrow1.yy",},
     {"name":"spr_wood_crate","order":7,"path":"sprites/spr_wood_crate/spr_wood_crate.yy",},
     {"name":"spr_xp_orb","order":2,"path":"sprites/spr_xp_orb/spr_xp_orb.yy",},
+    {"name":"Sprite106","order":12,"path":"sprites/Sprite106/Sprite106.yy",},
   ],
 }
