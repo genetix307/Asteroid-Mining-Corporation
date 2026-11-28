@@ -1,5 +1,5 @@
 {
-  "$GMExtension":"",
+  "$GMExtension":"v1",
   "%Name":"AdMob",
   "androidactivityinject":"",
   "androidclassname":"GoogleMobileAdsGM",
@@ -128,8 +128,10 @@
   ],
   "iosThirdPartyFrameworkEntries":[],
   "license":"",
+  "maccodeinjection":"",
   "maccompilerflags":"",
   "maclinkerflags":"-ObjC",
+  "macProps":false,
   "macsourcedir":"",
   "name":"AdMob",
   "options":[

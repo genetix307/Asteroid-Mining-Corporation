@@ -13,8 +13,8 @@
   "name":"supernova_explosion",
   "overriddenProperties":[],
   "parent":{
-    "name":"Mining",
-    "path":"folders/Objects/Environment/Mining.yy",
+    "name":"Environment",
+    "path":"folders/Objects/Environment.yy",
   },
   "parentObjectId":{
     "name":"def_weapon_player",

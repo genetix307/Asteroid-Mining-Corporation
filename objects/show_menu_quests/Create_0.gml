@@ -1,6 +1,6 @@
 depth=-10010
 
-questsTotal=45
+questsTotal=90
 questsCompleted=check_quests_completed()
 
 //Create Quest buttons

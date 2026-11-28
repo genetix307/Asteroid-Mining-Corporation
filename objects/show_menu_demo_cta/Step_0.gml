@@ -1,1 +1,1 @@
-if input_pause() {room=rm_worldmap}
+if input_pause() {room=rm_menu_upgrades}

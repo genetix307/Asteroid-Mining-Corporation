@@ -10,4 +10,5 @@ collected=0
 current=0
 goal=0
 
+demo=0
 

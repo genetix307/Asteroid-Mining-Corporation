@@ -32,10 +32,10 @@ if myID=28 {myDesc="Destroy 50 Diamond Asteroids" myReward=800 current=store.dia
 if myID=29 {myDesc="Destroy 100 Diamond Asteroids" myReward=1000 current=store.diamond_destroyed goal=100}
 if myID=30 {myDesc="Destroy 300 Diamond Asteroids" myReward=1500 current=store.diamond_destroyed goal=300}
 if myID=31 {myDesc="Deal 25 Damage in a Hit" myReward=100 current=store.damage_dealt_hit goal=25}
-if myID=32 {myDesc="Deal 250 Damage in a Hit" myReward=100 current=store.damage_dealt_hit goal=250}
-if myID=33 {myDesc="Deal 500 Damage in a Hit" myReward=100 current=store.damage_dealt_hit goal=500}
-if myID=34 {myDesc="Deal 750 Damage in a Hit" myReward=100 current=store.damage_dealt_hit goal=750}
-if myID=35 {myDesc="Deal 1000 Damage in a Hit" myReward=100 current=store.damage_dealt_hit goal=1000}
+if myID=32 {myDesc="Deal 100 Damage in a Hit" myReward=500 current=store.damage_dealt_hit goal=100}
+if myID=33 {myDesc="Deal 200 Damage in a Hit" myReward=1000 current=store.damage_dealt_hit goal=200}
+if myID=34 {myDesc="Deal 500 Damage in a Hit" myReward=2500 current=store.damage_dealt_hit goal=500}
+if myID=35 {myDesc="Deal 1000 Damage in a Hit" myReward=5000 current=store.damage_dealt_hit goal=1000}
 if myID=36 {myDesc="Unlock a Power Up" myReward=50 current=store.powerups_unlocked goal=1}
 if myID=37 {myDesc="Unlock 3 Power Ups" myReward=200 current=store.powerups_unlocked goal=3}
 if myID=38 {myDesc="Unlock 5 Power Ups" myReward=300 current=store.powerups_unlocked goal=5}
@@ -55,6 +55,8 @@ if input_a() {
 alarm[0]=2	
 }
 
+//DEMO
+if myID>45 {myDesc="Locked in Demo" demo=1 greyed_out=1}
 
 
 

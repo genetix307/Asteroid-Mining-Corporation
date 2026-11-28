@@ -23,7 +23,6 @@
     {"$GMFolder":"","%Name":"Effects","folderPath":"folders/Objects/Effects.yy","name":"Effects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Environment","folderPath":"folders/Objects/Environment.yy","name":"Environment","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Items","folderPath":"folders/Objects/Environment/Items.yy","name":"Items","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"Mining","folderPath":"folders/Objects/Environment/Mining.yy","name":"Mining","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Menu","folderPath":"folders/Objects/Menu.yy","name":"Menu","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"buttons","folderPath":"folders/Objects/Menu/buttons.yy","name":"buttons","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"OLD","folderPath":"folders/Objects/Menu/buttons/OLD.yy","name":"OLD","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -111,7 +110,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"Asteroid Mining Corporation",
   "resources":[
@@ -192,6 +191,7 @@
     {"id":{"name":"btn_stat_upgrade","path":"objects/btn_stat_upgrade/btn_stat_upgrade.yy",},},
     {"id":{"name":"btn_stats","path":"objects/btn_stats/btn_stats.yy",},},
     {"id":{"name":"btn_steam_wishlist","path":"objects/btn_steam_wishlist/btn_steam_wishlist.yy",},},
+    {"id":{"name":"btn_superpowers","path":"objects/btn_superpowers/btn_superpowers.yy",},},
     {"id":{"name":"btn_use_item","path":"objects/btn_use_item/btn_use_item.yy",},},
     {"id":{"name":"btn_vsync","path":"objects/btn_vsync/btn_vsync.yy",},},
     {"id":{"name":"btn_worldmap","path":"objects/btn_worldmap/btn_worldmap.yy",},},
@@ -572,7 +572,6 @@
     {"id":{"name":"spr_weapon_effect_arrow1","path":"sprites/spr_weapon_effect_arrow1/spr_weapon_effect_arrow1.yy",},},
     {"id":{"name":"spr_wood_crate","path":"sprites/spr_wood_crate/spr_wood_crate.yy",},},
     {"id":{"name":"spr_xp_orb","path":"sprites/spr_xp_orb/spr_xp_orb.yy",},},
-    {"id":{"name":"Sprite106","path":"sprites/Sprite106/Sprite106.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
